@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vaishnavi Portfolio</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+
+<style>
+
+body{
+    font-family: 'Poppins',sans-serif;
+    background:#0a0f2c;
+    color:white;
+    scroll-behavior:smooth;
+}
+
+.navbar{
+    background:rgba(0,0,0,.8);
+    backdrop-filter:blur(10px);
+}
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    background:linear-gradient(135deg,#0a0f2c,#181f55);
+}
+
+.profile-img{
+    width:280px;
+    border-radius:50%;
+    border:5px solid #8b5cf6;
+    box-shadow:0 0 30px #8b5cf6;
+}
+.about-section{
+    padding:80px 50px;
+    background:#030b3f;
+    color:white;
+}
+
+.section-title{
+    text-align:center;
+    color:#9b59ff;
+    font-size:50px;
+    margin-bottom:30px;
+}
+
+.about-content{
+    max-width:900px;
+    margin:auto;
+    text-align:center;
+    font-size:20px;
+    line-height:1.8;
+}
+
+.about-cards{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    margin-top:50px;
+    flex-wrap:wrap;
+}
+
+.about-card{
+    width:300px;
+    padding:25px;
+    background:#121b5a;
+    border:1px solid #9b59ff;
+    border-radius:15px;
+    box-shadow:0 0 15px rgba(155,89,255,0.5);
+    text-align:center;
+    transition:0.3s;
+}
+#about h2{
+    text-align: center;
+    margin-bottom: 30px;
+}
+#about h2{
+    color: #8b5cf6;
+}
+.about-title{
+    color: #8b5cf6;
+}
+
+.about-card:hover{
+    transform:translateY(-10px);
+}
+
+.about-card h3{
+    color:#9b59ff;
+    margin-bottom:15px;
+}
+
+.about-card p{
+    color:white;
+}
+
+
+.highlight{
+    color:#8b5cf6;
+}
+
+.btn-custom{
+    background:#8b5cf6;
+    color:white;
+    border:none;
+}
+
+.btn-custom:hover{
+    background:#6d28d9;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:40px;
+    color:#8b5cf6;
+}
+
+.skill-bar{
+    height:10px;
+    background:#222;
+    border-radius:10px;
+}
+
+.skill-fill{
+    height:10px;
+    background:#8b5cf6;
+    border-radius:10px;
+}
+.project-card{
+    background:#131a44;
+    border-radius:15px;
+    padding:30px;
+    text-align:center;
+    height:100%;
+    transition:.4s;
+}
+
+
+.project-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 20px #8b5cf6;
+}
+
+.project-icon{
+    font-size:60px;
+    color:#8b5cf6;
+    margin-bottom:20px;
+}
+.project-btn{
+    background:#8b5cf6;
+    color:white;
+    border:none;
+    border-radius:30px;
+    padding:10px 25px;
+    text-decoration:none;
+}
+
+.project-card h4{
+    min-height:80px;
+}
+
+.project-card p{
+    min-height:90px;
+}
+
+.card{
+    background:#131a44;
+    color:white;
+    border:none;
+    transition:.4s;
+    height:100%;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 20px #8b5cf6;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 20px #8b5cf6;
+}
+
+.contact-box{
+    background:#131a44;
+    padding:20px;
+    border-radius:15px;
+}
+
+footer{
+    background:black;
+    text-align:center;
+    padding:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+<div class="container">
+
+<a class="navbar-brand fw-bold" href="#">
+VAISHNAVI  SUBRAMANIAN
+</a>
+
+<button class="navbar-toggler"
+data-bs-toggle="collapse"
+data-bs-target="#menu">
+
+<span class="navbar-toggler-icon"></span>
+
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+<a class="nav-link" href="#home">HOME</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#about">ABOUT</a>
+</li>
+
+
+
+<li class="nav-item">
+<a class="nav-link" href="#projects">PROJECTS</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#certificates">CERTIFICATES</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#contact">CONTACT</a>
+</li>
+
+</ul>
+
+</div>
+</div>
+</nav>
+
+<!-- Home -->
+
+<section class="hero" id="home">
+
+<div class="container">
+
+<div class="row align-items-center">
+
+<div class="col-md-6">
+
+<h1 class="display-3 fw-bold">
+HI, I'M
+<span class="highlight">
+VAISHNAVI 
+</span>
+</h1>
+
+<h3 id="typing"></h3>
+
+<p>
+MCA GRADUATE | JAVA DEVELOPER | 
+TECHNICAL TRAINER | FREELANCER
+</p>
+
+<a href="#projects" class="btn btn-custom m-2">
+VIEW PROJECTS
+</a>
+
+<a href="c:\Users\vaish\Downloads\VAISHNAVIS .pdf" class="btn btn-outline-light m-2">
+DOWNLOAD RESUME
+</a>
+
+
+
+</div>
+
+<div class="col-md-6 text-center">
+
+<img src="E:\PERSONAL  DOCUMENT\MYSELF.JPG"
+class="profile-img">
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- About -->
+
+<section id="about" class="about-section">
+    <h2>ABOUT ME</h2>
+ 
+
+    <div class="about-content">
+        <p>
+            MCA Graduate, Technical Trainer, and Web Developer with expertise in
+            Java, Python, HTML, CSS, JavaScript, and React. Experienced in
+            developing responsive web applications and delivering technical
+            training to students and professionals.
+        </p>
+
+        <p>
+            Passionate about problem-solving, emerging technologies, and building
+            innovative solutions that create real-world impact. Dedicated to
+            continuous learning and professional excellence in the IT industry.
+        </p>
+    </div>
+
+    <div class="about-cards">
+        <div class="card">
+            <h3>🎓 MCA Graduate</h3>
+            <p>Strong academic foundation in Computer Applications.</p>
+        </div>
+
+        <div class="card">
+            <h3>👩‍🏫 Technical Trainer</h3>
+            <p>Experience in teaching programming and web technologies.</p>
+        </div>
+
+        <div class="card">
+            <h3>💻 Web Developer</h3>
+            <p>Building responsive and user-friendly web applications.</p>
+        </div>
+    </div>
+</section>
+<!-- Skills -->
+
+<section class="container py-5">
+
+<h2 class="section-title">SKILLS</h2>
+
+<p>HTML</p>
+<div class="skill-bar">
+<div class="skill-fill" style="width:95%"></div>
+</div>
+
+<p class="mt-3">CSS</p>
+<div class="skill-bar">
+<div class="skill-fill" style="width:90%"></div>
+</div>
+
+<p class="mt-3">JAVASCRIPT</p>
+<div class="skill-bar">
+<div class="skill-fill" style="width:85%"></div>
+</div>
+
+<p class="mt-3"> C & C++</p>
+<div class="skill-bar">
+<div class="skill-fill" style="width:85%"></div>
+</div>
+
+<p class="mt-3">JAVA</p>
+<div class="skill-bar">
+<div class="skill-fill" style="width:90%"></div>
+</div>
+<p class="mt-3">PYTHON</p>
+<div class="skill-bar">
+<div class="skill-fill" style="width:90%"></div>
+</div>
+
+<p class="mt-3">MYSQL</p>
+<div class="skill-bar">
+<div class="skill-fill" style="width:85%"></div>
+</div>
+
+
+</section>
+
+
+
+<!-- Projects -->
+
+<section id="projects" class="container py-5">
+
+<h2 class="section-title">PROJECTS</h2>
+
+<div class="row g-4">
+
+<div class="col-md-4">
+<div class="project-card">
+
+<i class="fas fa-brain project-icon"></i>
+
+<h4>AI Toxic Comment Classifier</h4>
+
+<p>
+AI & NLP based project for detecting harmful comments using semantic analysis.
+</p>
+
+<a href="https://github.com/vaishu1802/APPLYING-AI-AND-SEMANTIC-ANALYSIS-USING-TOXIC-COMMENT-CLASSIFIER" class="project-btn">
+
+ View Project
+
+</a>
+
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="project-card">
+
+<i class="fas fa-code project-icon"></i>
+
+<h4>Portfolio Website</h4>
+
+<p>
+Responsive portfolio website developed using HTML, CSS and Bootstrap.
+</p>
+
+<a href="#" class="project-btn">
+View Project
+</a>
+
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="project-card">
+
+<i class="fas fa-graduation-cap project-icon"></i>
+
+<h4>Virtual Study Platform</h4>
+
+<p>
+Online learning platform developed using Python and Django.
+</p>
+
+<a href="#" class="project-btn">
+View Project
+</a>
+
+</div>
+</div>
+
+</div>
+
+</section>
+
+                   
+
+
+
+<!-- Certificates -->
+
+<section id="certificates" class="container py-5">
+
+<h2 class="section-title">CERTIFICATES</h2>
+
+<div class="row">
+
+<div class="col-md-4">
+<div class="card p-3">
+PYTHON - BESANT TECHNOLOGIES
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card p-3">
+ ADVANCED PYTHON - ZUKUN ACADEMY
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card p-3">
+<img src="E:\CERTIFICATES\JAVASCRIPT.JPG" alt="JAVASCRIPT">       
+JAVASCRIPT - LEARNZ DEVELOPMENT HUB
+</div>
+</div>
+<div class="col-md-4">
+<div class="card p-3">
+<img src="E:\CERTIFICATES\NPTEL DATASCIENCE.JPG" alt="DATASCIENCE">       
+DATASCIENCE- NPTEL (IIT)
+</div>
+</div>
+<div class="col-md-4">
+<div class="card p-3">
+<img src="E:\CERTIFICATES\NPTEL IOT.JPG" alt="INTERNET OF THINGS">       
+INTERNET OF THINGS- NPTEL 
+</div>
+</div>
+
+
+</div>
+
+</section>
+
+<!-- Contact -->
+
+<section id="contact" class="container py-5">
+
+<h2 class="section-title">CONTACT</h2>
+
+<div class="contact-box text-center">
+
+<h5>Email</h5>
+<p>vaishnavis.freelancer@gmail.com</p>
+
+<a href="https://www.linkedin.com/in/vaishnavi-s-14627b2a1?"
+class="btn btn-primary m-2">
+<i class="fab fa-linkedin"></i>
+LinkedIn
+</a>
+
+<a href="https://github.com/vaishu1802"
+class="btn btn-dark m-2">
+<i class="fab fa-github"></i>
+GitHub
+</a>
+
+</div>
+
+</section>
+
+<footer>
+© 2026 Vaishnavi Portfolio
+</footer>
+
+<script>
+
+const texts=[
+"WEB DEVELOPER",
+"JAVA DEVLOPER",
+"TECHNICAL TRAINER",
+"FREELANCER",
+
+];
+
+let count=0;
+let index=0;
+
+function type(){
+
+let current=texts[count];
+
+document.getElementById("typing").innerHTML=
+current.substring(0,index++);
+
+if(index>current.length){
+
+count=(count+1)%texts.length;
+index=0;
+
+}
+
+setTimeout(type,150);
+
+}
+
+type();
+
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
